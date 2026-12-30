@@ -1,0 +1,5 @@
+{
+  "private": true,
+  "scripts": {"start": "esbuild main.tsx --bundle --minify --outfile=dist/app.js && .venv/bin/python server.py"},
+  "dependencies": {"react":"19.1.0", "react-dom":"19.1.0", "esbuild":"0.21.5"}
+}

@@ -1,0 +1,2 @@
+Flask>=3
+webauthn==3.1.0
